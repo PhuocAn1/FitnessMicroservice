@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: user-service #This is the name that will be registered with eureka server
+  config:
+    import: optional:configserver:http://localhost:8888
